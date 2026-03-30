@@ -31,4 +31,12 @@ export const certificates = [
     file: "/certificates/cert4.jpeg",
     type: "image",
   },
+  {
+    id: 5,
+    name: "Java Course",
+    org: "Scaler",
+    date: "Oct 2025",
+    file: "/certificates/cert5.png",
+    type: "image",
+  },
 ];
