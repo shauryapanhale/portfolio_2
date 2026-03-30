@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#0a0a0f] text-white font-sans overflow-x-hidden;
+    cursor: none;
+  }
+
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { @apply bg-[#0a0a0f]; }
+  ::-webkit-scrollbar-thumb { @apply bg-[#00d4ff]/40 rounded-full; }
+}
+
+@layer utilities {
+  .glass {
+  @apply bg-[#0d0d14] backdrop-blur-md border border-white/10 rounded-2xl;
+}
+
+
+  .neon-text {
+    @apply text-[#00d4ff];
+    text-shadow: 0 0 20px #00d4ff88;
+  }
+
+  .neon-border {
+    box-shadow: 0 0 20px #00d4ff33, inset 0 0 20px #00d4ff11;
+  }
+
+  .glow-violet {
+    box-shadow: 0 0 30px #7c3aed55;
+  }
+}
