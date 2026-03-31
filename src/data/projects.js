@@ -79,7 +79,15 @@ export const projects = [
     tags: ["Whisper", "Gemini", "Computer Vision", "Python"],
     category: "ML/AI",
   },
+  {
+  id: 11,
+  title: "Blue Carbon Credits Wallet",
+  shortDesc: "Blockchain wallet for trading and verifying Blue Carbon Credits, built for ADCET hackathon 2025.",
+  longDesc: "A blockchain-based wallet for trading and verifying Blue Carbon Credits, built for ADCET Hackathon 2025. Addresses the absence of transparent, tamper-proof infrastructure in the carbon credit market — where fraud and double-counting cost billions annually.",
+  tags: ["Solidity", "Ethereum", "Web3.js", "Smart Contracts"],
+  category: "Full-Stack",
+},
 ];
 
-export const categories = ["All", "ML/AI", "Full-Stack", "Mobile", "Computer Vision"];
+export const categories = ["All", "ML/AI", "Full-Stack", "Mobile", "Computer Vision", "Blockchain"];
 

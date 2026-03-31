@@ -79,7 +79,7 @@ export default function Projects() {
         <h2 className="font-heading font-bold text-4xl md:text-5xl mt-2">
           My <span className="text-[#00d4ff]">Projects</span>
         </h2>
-        <p className="text-white/40 mt-2">10 production-ready builds</p>
+        <p className="text-white/40 mt-2">11 production-ready builds</p>
       </div>
 
       {/* Filter pills */}
