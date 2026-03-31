@@ -6,7 +6,7 @@ const stats = [
   { icon: "🏆", label: "Hackathons", value: 5 },
   { icon: "💻", label: "Projects Built", value: 10 },
   { icon: "📜", label: "Certifications", value: certificates.length },
-  { icon: "🎓", label: "Current CGPA", value: 8.5, isFloat: true },
+  { icon: "🎓", label: "Current CGPA", value: 9.11, isFloat: true },
 ];
 
 const CloseIcon = () => (

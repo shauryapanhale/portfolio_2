@@ -12,7 +12,6 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ParticleBackground from "./components/ParticleBackground";
 
-
 export default function App() {
   const [showTop, setShowTop] = useState(false);
 
@@ -33,8 +32,9 @@ export default function App() {
   };
 
   return (
-    <div className="bg-[#0a0a0f] min-h-screen">
+    <div className="min-h-screen" style={{ background: "transparent" }}>
       <Cursor />
+      <ParticleBackground />
       <Toaster
         position="bottom-right"
         toastOptions={{
@@ -45,17 +45,17 @@ export default function App() {
           },
         }}
       />
-      <Navbar />
-      <Hero />
-      <About />
-      <Education />
-      <Projects />
-      <Certificates />
-      <ParticleBackground />
-      <Contact />
-      <Footer />
+      <div className="relative" style={{ zIndex: 1 }}>
+        <Navbar />
+        <Hero />
+        <About />
+        <Education />
+        <Projects />
+        <Certificates />
+        <Contact />
+        <Footer />
+      </div>
 
-      {/* Back to top button */}
       {showTop && (
         <button
           id="back-to-top"

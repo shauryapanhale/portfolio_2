@@ -11,20 +11,14 @@ export default function ParticleBackground() {
     let mouse = { x: null, y: null };
 
     const resize = () => {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
-  canvas.style.position = "fixed";
-  canvas.style.top = "0";
-  canvas.style.left = "0";
-  canvas.style.width = "100vw";
-  canvas.style.height = "100vh";
-};
-
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    };
 
     window.addEventListener("resize", resize);
     window.addEventListener("mousemove", (e) => {
       mouse.x = e.clientX;
-      mouse.y = e.clientY + window.scrollY;
+      mouse.y = e.clientY;
     });
 
     resize();
@@ -85,7 +79,6 @@ export default function ParticleBackground() {
         p.draw();
       });
 
-      // Draw lines between nearby particles
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
           const dx = particles[i].x - particles[j].x;
@@ -97,19 +90,13 @@ export default function ParticleBackground() {
           }
         }
 
-        // React to mouse
         if (mouse.x && mouse.y) {
           const dx = particles[i].x - mouse.x;
           const dy = particles[i].y - mouse.y;
           const dist = Math.sqrt(dx * dx + dy * dy);
           if (dist < MOUSE_DIST) {
             const alpha = (1 - dist / MOUSE_DIST) * 1.0;
-            drawLine(
-              particles[i],
-              { x: mouse.x, y: mouse.y },
-              alpha,
-              "#7c3aed"
-            );
+            drawLine(particles[i], { x: mouse.x, y: mouse.y }, alpha, "#7c3aed");
           }
         }
       }
@@ -128,8 +115,16 @@ export default function ParticleBackground() {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed top-0 left-0 w-full h-full pointer-events-none"
-      style={{ zIndex: 0, opacity: 1 }}
+      style={{
+        position: "fixed",
+        top: 0,
+        left: 0,
+        width: "100vw",
+        height: "100vh",
+        zIndex: 0,
+        opacity: 1,
+        pointerEvents: "none",
+      }}
     />
   );
 }
