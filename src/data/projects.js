@@ -61,7 +61,7 @@ export const projects = [
     shortDesc: "AI fashion recommendation platform with virtual try-on.",
     longDesc: "Delivers personalized outfit recommendations and virtual try-on using AI. Reduces decision fatigue and promotes sustainable wardrobe usage.",
     tags: ["Python", "AI", "React", "Computer Vision"],
-    category: "Full-Stack",
+    category: "Computer Vision",
   },
   {
     id: 9,
@@ -85,7 +85,7 @@ export const projects = [
   shortDesc: "Blockchain wallet for trading and verifying Blue Carbon Credits, built for ADCET hackathon 2025.",
   longDesc: "A blockchain-based wallet for trading and verifying Blue Carbon Credits, built for ADCET Hackathon 2025. Addresses the absence of transparent, tamper-proof infrastructure in the carbon credit market — where fraud and double-counting cost billions annually.",
   tags: ["Solidity", "Ethereum", "Web3.js", "Smart Contracts"],
-  category: "Full-Stack",
+  category: "Blockchain",
 },
 ];
 
