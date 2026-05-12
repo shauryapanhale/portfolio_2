@@ -6,6 +6,7 @@ export const certificates = [
     date: "Jan 2024",
     file: "/certificates/cert1.png",
     type: "image",
+    category: "Hackathon",
   },
   {
     id: 2,
@@ -14,6 +15,7 @@ export const certificates = [
     date: "June-July 2025",
     file: "/certificates/cert2.pdf",
     type: "pdf",
+    category: "Course",
   },
   {
     id: 3,
@@ -22,6 +24,7 @@ export const certificates = [
     date: "Nov 2025",
     file: "/certificates/cert3.pdf",
     type: "pdf",
+    category: "Course",
   },
   {
     id: 4,
@@ -30,6 +33,7 @@ export const certificates = [
     date: "Feb 2026",
     file: "/certificates/cert4.jpeg",
     type: "image",
+    category: "Hackathon",
   },
   {
     id: 5,
@@ -38,5 +42,24 @@ export const certificates = [
     date: "Oct 2025",
     file: "/certificates/cert5.png",
     type: "image",
+    category: "Course",
+  },
+  {
+    id: 6,
+    name: "Vishwanova Project Expo",
+    org: "Vishwanova",
+    date: "April 2026",
+    file: "/certificates/cert6.png",
+    type: "image",
+    category: "Hackathon",
+  },
+  {
+    id: 7,
+    name: "Appreciation - Ignisia AI Hackathon",
+    org: "Ignisia",
+    date: "April 2026",
+    file: "/certificates/cert7.pdf",
+    type: "pdf",
+    category: "Other",
   },
 ];

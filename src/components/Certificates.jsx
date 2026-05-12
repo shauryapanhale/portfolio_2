@@ -73,6 +73,7 @@ export default function Certificates() {
 
   // Animate cards when filter changes
   useEffect(() => {
+  const timeout = setTimeout(() => {
     anime({
       targets: ".cert-card",
       opacity: [0, 1],
@@ -81,7 +82,10 @@ export default function Certificates() {
       delay: anime.stagger(60),
       easing: "easeOutExpo",
     });
-  }, [activeCategory]);
+  }, 50); // wait for React to re-render first
+
+  return () => clearTimeout(timeout);
+}, [activeCategory]);
 
   const handleCertClick = (cert) => {
     if (cert.type === "pdf") {
